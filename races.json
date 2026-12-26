@@ -1,1 +1,20 @@
-PLACEHOLDER
+[
+  {
+    "id": "cdf",
+    "name": "Campo dei Fiori Trail",
+    "start": "2027-03-06",
+    "end": "2027-03-07",
+    "country": "Italia",
+    "region": "Lombardia",
+    "place": "Gavirate",
+    "lat": 45.842,
+    "lon": 8.715,
+    "distances": [12, 28, 38, 50, 70],
+    "elevations": [700, 1300, 2000, 2500, 4000],
+    "status": "confermata",
+    "url": "https://www.campodeifioritrail.it/",
+    "kinds": ["trail"],
+    "regOpen": "2026-11-15",
+    "fees": "Iscrizioni aperte dal 15 novembre 2026. Quote in aumento a metà dicembre. 70K circa 80€ in prima fascia."
+  }
+]
